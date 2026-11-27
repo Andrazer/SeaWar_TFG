@@ -36,6 +36,17 @@ public class ShipStats : MonoBehaviour
         }
     }
 
+    public void Heal(float amount)
+    {
+        if (isDead || amount <= 0f) return;
+
+        currentHealth += amount;
+        currentHealth = Mathf.Clamp(currentHealth, 0f, maxHealth);
+
+        OnHealthChanged?.Invoke(currentHealth, maxHealth);
+        Debug.Log(gameObject.name + " recuperó " + amount + " de vida. Vida actual: " + currentHealth);
+    }
+
     void Die()
     {
         if (isDead) return;
