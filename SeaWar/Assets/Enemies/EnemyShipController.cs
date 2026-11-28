@@ -5,6 +5,7 @@ public class EnemyShipController : MonoBehaviour
     [Header("Referencias")]
     public Rigidbody rb;
     public Transform playerTarget;
+    public CannonShooter cannonShooter;
 
     [Header("Navegación y Giro")]
     public float moveForce = 400f;
@@ -17,12 +18,19 @@ public class EnemyShipController : MonoBehaviour
     public float preferredDistance = 55f;
     public float stopBuffer = 8f;
 
+    [Header("Combate / Disparo")]
+    public float fireRange = 95f;
+    public float aimAngleTolerance = 18f;
+
     private ShipStats myStats;
 
     private void Awake()
     {
         if (rb == null)
             rb = GetComponent<Rigidbody>();
+
+        if (cannonShooter == null)
+            cannonShooter = GetComponentInChildren<CannonShooter>();
 
         myStats = GetComponent<ShipStats>();
     }
@@ -95,6 +103,12 @@ public class EnemyShipController : MonoBehaviour
             {
                 rb.AddRelativeForce(Vector3.forward * (moveInput * moveForce), ForceMode.Force);
             }
+        }
+
+        // 3. Disparo cuando el jugador está a alcance y el barco está encarado
+        if (cannonShooter != null && distance <= fireRange && Mathf.Abs(angleToTarget) <= aimAngleTolerance)
+        {
+            cannonShooter.TryFire();
         }
     }
 }
