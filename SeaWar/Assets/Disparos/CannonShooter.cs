@@ -39,6 +39,9 @@ public class CannonShooter : MonoBehaviour
 
     private float nextFireTime = 0f;
 
+    [Header("Control de Disparo")]
+    public bool requirePlayerInput = true;
+
     private void Awake()
     {
         if (shipRigidbody == null)
@@ -56,31 +59,41 @@ public class CannonShooter : MonoBehaviour
 
     private void Update()
     {
+        if (!requirePlayerInput) return;
         if (Keyboard.current == null) return;
 
-        if (Keyboard.current.spaceKey.isPressed && Time.time >= nextFireTime && HasAmmo())
+        if (Keyboard.current.spaceKey.isPressed)
         {
-            if (Projectile_Manager._Instance != null && cannonFirePoint != null)
-            {
-                Projectile_Manager._Instance.FireProjectileForward(
-                    cannonProjectileName,
-                    cannonFirePoint,
-                    transform,
-                    damageMultiplier
-                );
-
-                if (useAmmoLimit)
-                {
-                    currentAmmo = Mathf.Max(0, currentAmmo - 1);
-                    OnAmmoChanged?.Invoke(currentAmmo, maxAmmo);
-                }
-
-                ApplyForwardShipVelocityToSpawnedProjectile();
-                PlayFireSound();
-
-                nextFireTime = Time.time + fireCooldown;
-            }
+            TryFire();
         }
+    }
+
+    public bool TryFire()
+    {
+        if (Time.time < nextFireTime || !HasAmmo())
+            return false;
+
+        if (Projectile_Manager._Instance == null || cannonFirePoint == null)
+            return false;
+
+        Projectile_Manager._Instance.FireProjectileForward(
+            cannonProjectileName,
+            cannonFirePoint,
+            transform,
+            damageMultiplier
+        );
+
+        if (useAmmoLimit)
+        {
+            currentAmmo = Mathf.Max(0, currentAmmo - 1);
+            OnAmmoChanged?.Invoke(currentAmmo, maxAmmo);
+        }
+
+        ApplyForwardShipVelocityToSpawnedProjectile();
+        PlayFireSound();
+
+        nextFireTime = Time.time + fireCooldown;
+        return true;
     }
 
     public bool HasAmmo()

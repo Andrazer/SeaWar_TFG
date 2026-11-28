@@ -191,16 +191,13 @@ namespace Paulos.Projectiles
             if (targetHit)
                 return;
 
-            targetHit = true;
-
-            if (projectileMovementType == ProjectileMovementTypes.homing)
+            if (other != null && currentAttackerTF != null &&
+                (other.transform == currentAttackerTF || other.transform.IsChildOf(currentAttackerTF)))
             {
-                if (homingCorRunning)
-                {
-                    StopCoroutine(homingMovementCor);
-                    homingCorRunning = false;
-                }
+                return;
             }
+
+            targetHit = true;
 
             if (lifeTimerRunning)
             {
