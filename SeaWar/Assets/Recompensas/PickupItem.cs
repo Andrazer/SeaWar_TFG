@@ -43,7 +43,7 @@ public class PickupItem : MonoBehaviour
                 CannonShooter shooter = other.GetComponentInParent<CannonShooter>();
                 if (shooter != null)
                 {
-                    Debug.Log($"Munición (+{amount}) recogida por {stats.name}.");
+                    shooter.AddAmmo(Mathf.RoundToInt(amount));
                     applied = true;
                 }
                 break;
