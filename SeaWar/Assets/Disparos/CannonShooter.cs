@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using Paulos.Projectiles;
@@ -11,6 +12,11 @@ public class CannonShooter : MonoBehaviour
     [Header("Ajustes de Disparo")]
     public float fireCooldown = 0.5f;
     public float damageMultiplier = 1f;
+
+    [Header("Munición")]
+    public bool useAmmoLimit = true;
+    public int maxAmmo = 30;
+    public int currentAmmo = 30;
 
     [Header("Inercia del Barco")]
     public Rigidbody shipRigidbody;
@@ -29,6 +35,8 @@ public class CannonShooter : MonoBehaviour
     [Range(0.5f, 1.5f)]
     public float maxPitch = 1.05f;
 
+    public event Action<int, int> OnAmmoChanged;
+
     private float nextFireTime = 0f;
 
     private void Awake()
@@ -40,11 +48,17 @@ public class CannonShooter : MonoBehaviour
             fireAudioSource = GetComponentInChildren<AudioSource>();
     }
 
+    private void Start()
+    {
+        currentAmmo = Mathf.Clamp(currentAmmo, 0, maxAmmo);
+        OnAmmoChanged?.Invoke(currentAmmo, maxAmmo);
+    }
+
     private void Update()
     {
         if (Keyboard.current == null) return;
 
-        if (Keyboard.current.spaceKey.isPressed && Time.time >= nextFireTime)
+        if (Keyboard.current.spaceKey.isPressed && Time.time >= nextFireTime && HasAmmo())
         {
             if (Projectile_Manager._Instance != null && cannonFirePoint != null)
             {
@@ -55,12 +69,32 @@ public class CannonShooter : MonoBehaviour
                     damageMultiplier
                 );
 
+                if (useAmmoLimit)
+                {
+                    currentAmmo = Mathf.Max(0, currentAmmo - 1);
+                    OnAmmoChanged?.Invoke(currentAmmo, maxAmmo);
+                }
+
                 ApplyForwardShipVelocityToSpawnedProjectile();
                 PlayFireSound();
 
                 nextFireTime = Time.time + fireCooldown;
             }
         }
+    }
+
+    public bool HasAmmo()
+    {
+        return !useAmmoLimit || currentAmmo > 0;
+    }
+
+    public void AddAmmo(int amount)
+    {
+        if (amount <= 0) return;
+
+        currentAmmo = Mathf.Clamp(currentAmmo + amount, 0, maxAmmo);
+        OnAmmoChanged?.Invoke(currentAmmo, maxAmmo);
+        Debug.Log($"Munición añadida: +{amount}. Total: {currentAmmo}/{maxAmmo}");
     }
 
     private void ApplyForwardShipVelocityToSpawnedProjectile()
@@ -104,7 +138,7 @@ public class CannonShooter : MonoBehaviour
     {
         if (fireAudioSource == null) return;
 
-        fireAudioSource.pitch = Random.Range(minPitch, maxPitch);
+        fireAudioSource.pitch = UnityEngine.Random.Range(minPitch, maxPitch);
 
         if (fireClip != null)
             fireAudioSource.PlayOneShot(fireClip);
