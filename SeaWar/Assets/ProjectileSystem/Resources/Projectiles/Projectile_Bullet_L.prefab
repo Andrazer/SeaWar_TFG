@@ -368,15 +368,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6958353904057078126, guid: 3cbc38e5091e69944af3173e29f02280, type: 3}
       propertyPath: m_LocalScale.x
-      value: 25
+      value: 15.000001
       objectReference: {fileID: 0}
     - target: {fileID: 6958353904057078126, guid: 3cbc38e5091e69944af3173e29f02280, type: 3}
       propertyPath: m_LocalScale.y
-      value: 25
+      value: 15.000001
       objectReference: {fileID: 0}
     - target: {fileID: 6958353904057078126, guid: 3cbc38e5091e69944af3173e29f02280, type: 3}
       propertyPath: m_LocalScale.z
-      value: 25
+      value: 15.000001
       objectReference: {fileID: 0}
     - target: {fileID: 6958353904057078126, guid: 3cbc38e5091e69944af3173e29f02280, type: 3}
       propertyPath: m_LocalPosition.x
@@ -440,7 +440,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8008929075851923184, guid: 3cbc38e5091e69944af3173e29f02280, type: 3}
       propertyPath: speed
-      value: 30
+      value: 60
       objectReference: {fileID: 0}
     - target: {fileID: 8008929075851923184, guid: 3cbc38e5091e69944af3173e29f02280, type: 3}
       propertyPath: baseDamage
