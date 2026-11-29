@@ -11,8 +11,15 @@ public class ShipStats : MonoBehaviour
     public bool isPlayer = false;
 
     public event Action<float, float> OnHealthChanged;
+    public event Action<ShipStats> OnShipDestroyed;
 
     private bool isDead = false;
+    private ShipSinking shipSinking;
+
+    void Awake()
+    {
+        shipSinking = GetComponent<ShipSinking>();
+    }
 
     void Start()
     {
@@ -53,6 +60,12 @@ public class ShipStats : MonoBehaviour
         isDead = true;
 
         Debug.Log(gameObject.name + " ha sido destruido.");
-        Destroy(gameObject);
+        OnShipDestroyed?.Invoke(this);
+
+        // Si el barco tiene ShipSinking, él se encargará de hundirlo y destruirlo al tocar el fondo
+        if (shipSinking == null)
+        {
+            Destroy(gameObject);
+        }
     }
 }
