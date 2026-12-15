@@ -34,15 +34,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1301656416789614748, guid: 12c1f86d0995ee94db6886360eca1c82, type: 3}
       propertyPath: InitialModule.startColor.maxColor.b
-      value: 0.038341057
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1301656416789614748, guid: 12c1f86d0995ee94db6886360eca1c82, type: 3}
       propertyPath: InitialModule.startColor.maxColor.g
-      value: 0.050356016
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1301656416789614748, guid: 12c1f86d0995ee94db6886360eca1c82, type: 3}
       propertyPath: InitialModule.startColor.maxColor.r
-      value: 0.05660379
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1301656416789614748, guid: 12c1f86d0995ee94db6886360eca1c82, type: 3}
       propertyPath: InitialModule.startLifetime.minScalar
@@ -190,6 +190,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 18f9d8452588c8a4489d610f2039bb4b, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: edf36c3cc42de804bb8b766ece3de337, type: 2}
     - target: {fileID: 919132149155446097, guid: 18f9d8452588c8a4489d610f2039bb4b, type: 3}
       propertyPath: m_Name
       value: Bullet_L
@@ -440,11 +444,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8008929075851923184, guid: 3cbc38e5091e69944af3173e29f02280, type: 3}
       propertyPath: speed
-      value: 60
+      value: 80
       objectReference: {fileID: 0}
     - target: {fileID: 8008929075851923184, guid: 3cbc38e5091e69944af3173e29f02280, type: 3}
       propertyPath: baseDamage
-      value: 10
+      value: 15
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 5967623448788460573, guid: 3cbc38e5091e69944af3173e29f02280, type: 3}
