@@ -1,6 +1,6 @@
 # SeaWar_TFG
 
-![Mapa de SeaWar](SeaWar/LogoSeaWar.png)
+![Logo de SeaWar](SeaWar/LogoSeaWar.png)
 
 Juego de combate naval desarrollado en **Unity** donde controlas un barco a través de un archipiélago con progresión de sur a norte, gestionando integridad del casco, munición, economía y apoyo táctico.
 
