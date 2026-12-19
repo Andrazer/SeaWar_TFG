@@ -3,7 +3,8 @@ using UnityEngine;
 public enum PickupEffectType
 {
     Health,
-    Ammo
+    Ammo,
+    Coins
 }
 
 public class PickupItem : MonoBehaviour
@@ -41,10 +42,32 @@ public class PickupItem : MonoBehaviour
 
             case PickupEffectType.Ammo:
                 CannonShooter shooter = other.GetComponentInParent<CannonShooter>();
+                if (shooter == null)
+                    shooter = stats.GetComponentInChildren<CannonShooter>();
+
                 if (shooter != null)
                 {
                     shooter.AddAmmo(Mathf.RoundToInt(amount));
                     applied = true;
+                }
+                break;
+
+            case PickupEffectType.Coins:
+                CoinWallet wallet = other.GetComponentInParent<CoinWallet>();
+                if (wallet == null)
+                    wallet = stats.GetComponentInChildren<CoinWallet>();
+                if (wallet == null)
+                    wallet = FindFirstObjectByType<CoinWallet>();
+
+                if (wallet != null)
+                {
+                    int coinAmount = Mathf.Max(1, Mathf.RoundToInt(amount));
+                    wallet.AddCoins(coinAmount);
+                    applied = true;
+                }
+                else
+                {
+                    Debug.LogWarning("[PickupItem] No se encontró CoinWallet en escena para sumar monedas.");
                 }
                 break;
         }

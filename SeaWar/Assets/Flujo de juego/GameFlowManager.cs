@@ -1,6 +1,10 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem;
+#endif
+
 public class GameFlowManager : MonoBehaviour
 {
     [Header("Paneles de UI")]
@@ -8,6 +12,12 @@ public class GameFlowManager : MonoBehaviour
     public GameObject hudPanel;
     public GameObject gameOverPanel;
     public GameObject youWinPanel;
+
+    [Header("Inicio por Teclado / Táctil")]
+    [Tooltip("Permite iniciar con Intro/Enter o Espacio mientras IntroPanel esté visible")]
+    public bool startWithEnterKey = true;
+    [Tooltip("Opcional: también permite iniciar con un toque en pantalla (útil si pruebas en móvil)")]
+    public bool startWithTouch = false;
 
     [Header("Barcos Clave")]
     [Tooltip("ShipStats de UserShip para detectar derrota")]
@@ -20,10 +30,10 @@ public class GameFlowManager : MonoBehaviour
     public float winDelay = 2f;
 
     private bool isGameEnded = false;
+    private bool hasStarted = false;
 
     private void Awake()
     {
-        // Si no se asignan en el Inspector, intentamos localizar jugador y jefe automáticamente
         if (playerStats == null || bossStats == null)
         {
             ShipStats[] allShips = FindObjectsByType<ShipStats>(FindObjectsSortMode.None);
@@ -64,8 +74,8 @@ public class GameFlowManager : MonoBehaviour
     private void Start()
     {
         isGameEnded = false;
+        hasStarted = false;
 
-        // Estado inicial: mostramos IntroPanel, ocultamos HUD y paneles finales, y pausamos el tiempo
         if (introPanel != null) introPanel.SetActive(true);
         if (hudPanel != null) hudPanel.SetActive(false);
         if (gameOverPanel != null) gameOverPanel.SetActive(false);
@@ -74,11 +84,66 @@ public class GameFlowManager : MonoBehaviour
         Time.timeScale = 0f;
     }
 
+    private void Update()
+    {
+        if (hasStarted || isGameEnded) return;
+        if (introPanel == null || !introPanel.activeInHierarchy) return;
+
+        if (startWithEnterKey && WasStartKeyPressed())
+        {
+            StartGame();
+            return;
+        }
+
+        if (startWithTouch && WasScreenTouched())
+        {
+            StartGame();
+        }
+    }
+
+    private bool WasStartKeyPressed()
+    {
+#if ENABLE_INPUT_SYSTEM
+        if (Keyboard.current != null &&
+            (Keyboard.current.enterKey.wasPressedThisFrame ||
+             Keyboard.current.numpadEnterKey.wasPressedThisFrame))
+        {
+            return true;
+        }
+#endif
+
+#if ENABLE_LEGACY_INPUT_MANAGER
+        if (Input.GetKeyDown(KeyCode.Return) ||
+            Input.GetKeyDown(KeyCode.KeypadEnter))
+        {
+            return true;
+        }
+#endif
+        return false;
+    }
+
+    private bool WasScreenTouched()
+    {
+#if ENABLE_INPUT_SYSTEM
+        if (Touchscreen.current != null && Touchscreen.current.primaryTouch.press.wasPressedThisFrame)
+            return true;
+#endif
+
+#if ENABLE_LEGACY_INPUT_MANAGER
+        if (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Began)
+            return true;
+#endif
+        return false;
+    }
+
     /// <summary>
-    /// Conectar este método al evento OnClick del botón Jugar en IntroPanel.
+    /// Se puede llamar desde Intro/Enter o desde el evento OnClick del botón Jugar.
     /// </summary>
     public void StartGame()
     {
+        if (hasStarted) return;
+        hasStarted = true;
+
         if (introPanel != null) introPanel.SetActive(false);
         if (hudPanel != null) hudPanel.SetActive(true);
         if (gameOverPanel != null) gameOverPanel.SetActive(false);
@@ -127,12 +192,11 @@ public class GameFlowManager : MonoBehaviour
         Time.timeScale = 0f;
     }
 
-    /// <summary>
-    /// Conectar este método al evento OnClick de los botones Reiniciar en GameOverPanel y YouWinPanel.
-    /// </summary>
     public void RestartGame()
     {
         CancelInvoke();
+        hasStarted = false;
+        isGameEnded = false;
         Time.timeScale = 1f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
