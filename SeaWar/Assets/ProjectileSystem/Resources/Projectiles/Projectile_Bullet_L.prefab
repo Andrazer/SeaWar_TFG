@@ -59,7 +59,7 @@ PrefabInstance:
     - target: {fileID: 4002363671458899705, guid: 12c1f86d0995ee94db6886360eca1c82, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f3911f23808416e44b0672eec3634211, type: 2}
+      objectReference: {fileID: 2100000, guid: 8414a882bb3833c4db1356ae4513f861, type: 2}
     - target: {fileID: 4538439537669616412, guid: 12c1f86d0995ee94db6886360eca1c82, type: 3}
       propertyPath: m_Name
       value: Particle_Impact_Chuncks

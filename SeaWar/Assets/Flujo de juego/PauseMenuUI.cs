@@ -18,6 +18,7 @@ public class PauseMenuUI : MonoBehaviour
     public GameObject introPanel;
     public GameObject gameOverPanel;
     public GameObject youWinPanel;
+    public GameObject shopPanel;
 
     [Header("Estado")]
     public bool isPaused = false;
@@ -33,7 +34,6 @@ public class PauseMenuUI : MonoBehaviour
     {
         if (WasPauseKeyPressed())
         {
-            // No permitir pausar mientras esté la intro, Game Over o You Win
             if (IsAnyBlockingPanelActive()) return;
 
             if (isPaused)
@@ -68,6 +68,7 @@ public class PauseMenuUI : MonoBehaviour
         if (introPanel != null && introPanel.activeInHierarchy) return true;
         if (gameOverPanel != null && gameOverPanel.activeInHierarchy) return true;
         if (youWinPanel != null && youWinPanel.activeInHierarchy) return true;
+        if (!isPaused && shopPanel != null && shopPanel.activeInHierarchy) return true;
         return false;
     }
 
@@ -75,6 +76,7 @@ public class PauseMenuUI : MonoBehaviour
     {
         isPaused = true;
 
+        if (shopPanel != null) shopPanel.SetActive(false);
         if (pausePanel != null) pausePanel.SetActive(true);
         if (controlsPanel != null) controlsPanel.SetActive(false);
         if (hudPanel != null) hudPanel.SetActive(false);
