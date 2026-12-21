@@ -21,31 +21,35 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Mat_Projectile_Bullet
-  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
-  m_Parent: {fileID: 2100000, guid: edf36c3cc42de804bb8b766ece3de337, type: 2}
-  m_ModifiedSerializedProperties: 2
+  m_Shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
+  m_Parent: {fileID: 2100000, guid: 8414a882bb3833c4db1356ae4513f861, type: 2}
+  m_ModifiedSerializedProperties: 18
   m_ValidKeywords:
-  - _EMISSION
+  - _ALPHABLEND_ON
   m_InvalidKeywords:
   - _FLIPBOOKBLENDING_OFF
-  m_LightmapFlags: 6
+  m_LightmapFlags: 0
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
+  m_CustomRenderQueue: 3000
   stringTagMap:
-    RenderType: Opaque
+    RenderType: Transparent
   disabledShaderPasses:
   - MOTIONVECTORS
+  - GRABPASS
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
+    - _DstBlend: 1
     - _Metallic: 0.8
+    - _SrcBlend: 5
+    - _ZWrite: 0
     m_Colors:
-    - _BaseColor: {r: 0.90188676, g: 0.16846557, b: 0.16846557, a: 0.17254902}
-    - _Color: {r: 0.90188676, g: 0.16846552, b: 0.16846552, a: 0.17254902}
+    - _BaseColor: {r: 0.4117647, g: 0.4117647, b: 0.4117647, a: 1}
+    - _Color: {r: 0.41176468, g: 0.41176468, b: 0.41176468, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
