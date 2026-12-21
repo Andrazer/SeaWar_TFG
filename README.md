@@ -18,6 +18,12 @@ Juego de combate naval desarrollado en **Unity** donde controlas un barco a trav
   - **Aliado:** espera en su zona hasta que el jugador entra en el radio de activación, acompaña en formación paralela y ataca a enemigos cercanos (`AllyEscortAI`).
 - **HUD y feedback:** radar, retícula de puntería de misiles, barras de salud flotantes por embarcación (`ShipHealthBar`), HUD del jefe y gestión de flujo/pausa (`GameFlowManager`).
 
+## Instalación y ejecución
+
+1. Descarga el archivo `.zip` del proyecto.
+2. Descomprímelo en una ruta local corta y sin caracteres especiales (por ejemplo, `D:\SeaWar_TFG`), evitando carpetas con sincronización automática activa si vas a abrir el editor.
+3. Entra en la carpeta extraída y ejecuta `SeaWar.exe` (Windows).
+
 ## Controles e instrucciones de juego
 
 | Acción | Entrada | Notas |
@@ -27,19 +33,21 @@ Juego de combate naval desarrollado en **Unity** donde controlas un barco a trav
 | Disparar cañones | `Barra espaciadora` | Sujeto a munición y `fireCooldown` |
 | Alternar cámara de misiles | `Q` | Entra/sale de la cámara de apuntado sin expulsarte tras disparar |
 | Disparar misil guiado | `F` | Solo en modo apuntado; 6 cargas sin recarga y *cooldown* entre lanzamientos |
-| Salir de cámara / pausa | `Esc` | Sale del modo misiles si está activo; en caso contrario pausa/sale |
+| Salir de cámara | `Q` | Sale del modo misiles si está activo |
+| Pausa | `P` | Entrar / Salir del modo pausa, se muestra un resumen con los controles |
+| Abrir / cerrar tienda | `T` | Pausa el juego y muestra el panel de mejoras/reparaciones |
 
 ### Flujo recomendado de partida
 1. Avanza con los cañones principales (`Espacio`) gestionando munición, cobertura y compras en tienda.
 2. Reserva los **6 misiles guiados** para objetivos prioritarios, agrupaciones o el jefe.
-3. Pulsa `Q` para fijar objetivo con la cámara dedicada y `F` para lanzar; la cámara permanece activa hasta que vuelvas a pulsar `Q` o `Esc`, permitiéndote comprobar el impacto o esperar el *cooldown*.
+3. Pulsa `Q` para fijar objetivo con la cámara dedicada y `F` para lanzar; la cámara permanece activa hasta que vuelvas a pulsar `Q`.
 4. Si el misil impacta en un barco, terreno o por debajo de la cota configurada del agua (`waterHeight`), detona aplicando daño en área en la capa enemiga.
 
 ## Estructura de scripts principales
 
 - `Assets/Scripts/Player/ShipController.cs` — Movimiento y timón del jugador (incluye multiplicador de propulsión de tienda).
 - `Assets/Scripts/Combat/CannonShooter.cs` — Gestión de disparo, cooldown, inercia y munición.
-- `Assets/Scripts/Combat/MissileLauncher.cs` — Cámara de apuntado conmutable (`Q`/`Esc`), lanzamiento (`F`), carga fija de 6 misiles y audio de lanzamiento.
+- `Assets/Scripts/Combat/MissileLauncher.cs` — Cámara de apuntado conmutable (`Q`), lanzamiento (`F`), carga fija de 6 misiles y audio de lanzamiento.
 - `Assets/Scripts/Combat/GuidedMissile.cs` — Guía hacia el punto fijado, umbral anti-órbita, detonación por colisión/trigger y corte por altura de agua.
 - `Assets/Scripts/Economy/CoinWallet.cs` — Saldo de monedas y eventos de cambio.
 - `Assets/Scripts/Economy/ShopManager.cs` — Tienda (munición y propulsión) y pausa asociada.

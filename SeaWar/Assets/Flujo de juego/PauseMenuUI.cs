@@ -20,6 +20,9 @@ public class PauseMenuUI : MonoBehaviour
     public GameObject youWinPanel;
     public GameObject shopPanel;
 
+    [Header("Integración opcional con misiles")]
+    public MissileLauncher missileLauncher;
+
     [Header("Estado")]
     public bool isPaused = false;
 
@@ -36,11 +39,33 @@ public class PauseMenuUI : MonoBehaviour
         {
             if (IsAnyBlockingPanelActive()) return;
 
+            // Si está en cámara de misiles y pulsa ESC, salimos de la cámara antes de pausar
+            if (!isPaused && IsEscapePressed() &&
+                missileLauncher != null && missileLauncher.IsAimModeActive)
+            {
+                missileLauncher.SetAimMode(false);
+                return;
+            }
+
             if (isPaused)
                 ResumeGame();
             else
                 PauseGame();
         }
+    }
+
+    private bool IsEscapePressed()
+    {
+#if ENABLE_INPUT_SYSTEM
+        if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+            return true;
+#endif
+
+#if ENABLE_LEGACY_INPUT_MANAGER
+        if (Input.GetKeyDown(KeyCode.Escape))
+            return true;
+#endif
+        return false;
     }
 
     private bool WasPauseKeyPressed()
@@ -90,7 +115,14 @@ public class PauseMenuUI : MonoBehaviour
 
         if (pausePanel != null) pausePanel.SetActive(false);
         if (controlsPanel != null) controlsPanel.SetActive(false);
-        if (hudPanel != null) hudPanel.SetActive(true);
+
+        bool canShowHud =
+            (introPanel == null || !introPanel.activeInHierarchy) &&
+            (gameOverPanel == null || !gameOverPanel.activeInHierarchy) &&
+            (youWinPanel == null || !youWinPanel.activeInHierarchy);
+
+        if (hudPanel != null && canShowHud)
+            hudPanel.SetActive(true);
 
         Time.timeScale = 1f;
     }
