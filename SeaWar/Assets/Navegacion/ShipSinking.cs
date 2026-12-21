@@ -10,10 +10,33 @@ public class ShipSinking : MonoBehaviour
     public float sinkTiltAngle = 12f;
     public float maxSinkDuration = 8f;
 
+    [Header("Fuego / Humo al hundirse")]
+    [Tooltip("Arrastra aquí el prefab VFX_Fire_01_Big_Smoke")]
+    public GameObject firePrefab;
+    [Tooltip("Punto opcional sobre la cubierta; si se deja vacío, usa el centro del barco")]
+    public Transform fireSpawnPoint;
+    [Tooltip("Desplazamiento local respecto al punto de spawn")]
+    public Vector3 fireLocalOffset = Vector3.zero;
+    [Tooltip("Si es true, el fuego sigue bajando con el barco; si es false, queda en el agua")]
+    public bool attachFireToShip = true;
+    [Tooltip("Tiempo de vida del efecto tras instanciarse (0 = no autodestruir)")]
+    public float fireLifetime = 10f;
+
+    [Header("Audio de explosión")]
+    [Tooltip("Objeto/AudioSource creado en el barco o en escena para la explosión")]
+    public AudioSource explosionSource;
+    [Tooltip("Clip de explosión al empezar a arder")]
+    public AudioClip explosionClip;
+    [Range(0f, 1f)]
+    public float explosionVolume = 0.85f;
+    [Tooltip("Variación ligera de tono para que no suene igual en cada barco")]
+    public Vector2 pitchRange = new Vector2(0.92f, 1.08f);
+
     private ShipStats shipStats;
     private Rigidbody rb;
     private EnemyShipController enemyController;
     private CannonShooter cannonShooter;
+    private GameObject spawnedFire;
 
     private bool isSinking = false;
     private float sinkTimer = 0f;
@@ -45,6 +68,9 @@ public class ShipSinking : MonoBehaviour
         isSinking = true;
         sinkTimer = 0f;
 
+        SpawnFireEffect();
+        PlayExplosionSound();
+
         if (enemyController != null)
             enemyController.enabled = false;
 
@@ -67,6 +93,43 @@ public class ShipSinking : MonoBehaviour
         }
     }
 
+    private void SpawnFireEffect()
+    {
+        if (firePrefab == null) return;
+
+        Transform anchor = fireSpawnPoint != null ? fireSpawnPoint : transform;
+        Transform parent = attachFireToShip ? anchor : null;
+
+        spawnedFire = Instantiate(firePrefab, anchor.position, anchor.rotation, parent);
+        spawnedFire.transform.localPosition += fireLocalOffset;
+        spawnedFire.SetActive(true);
+
+        ParticleSystem[] systems = spawnedFire.GetComponentsInChildren<ParticleSystem>(true);
+        for (int i = 0; i < systems.Length; i++)
+        {
+            var main = systems[i].main;
+            main.playOnAwake = true;
+            systems[i].Play(true);
+        }
+
+        if (fireLifetime > 0f)
+            Destroy(spawnedFire, fireLifetime);
+    }
+
+    private void PlayExplosionSound()
+    {
+        if (explosionSource == null) return;
+
+        AudioClip clipToPlay = explosionClip != null ? explosionClip : explosionSource.clip;
+        if (clipToPlay == null) return;
+
+        float minPitch = Mathf.Min(pitchRange.x, pitchRange.y);
+        float maxPitch = Mathf.Max(pitchRange.x, pitchRange.y);
+
+        explosionSource.pitch = Mathf.Max(0.1f, Random.Range(minPitch, maxPitch));
+        explosionSource.PlayOneShot(clipToPlay, explosionVolume);
+    }
+
     private void Update()
     {
         if (!isSinking) return;
@@ -86,6 +149,9 @@ public class ShipSinking : MonoBehaviour
         // Al llegar al fondo (o si supera el tiempo máximo por seguridad), desaparece
         if (transform.position.y <= bottomY || sinkTimer >= maxSinkDuration)
         {
+            if (!attachFireToShip && spawnedFire != null)
+                Destroy(spawnedFire);
+
             Destroy(gameObject);
         }
     }

@@ -1472,6 +1472,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &50775645
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2323,6 +2332,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &87891262
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3852,8 +3870,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -321.39, y: 48.927}
-  m_SizeDelta: {x: 490, y: 150}
+  m_AnchoredPosition: {x: -246.18, y: 33.5079}
+  m_SizeDelta: {x: 378.62, y: 147.9382}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &149728766
 MonoBehaviour:
@@ -4634,6 +4652,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &162750440
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6193,6 +6220,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: af8854b2b8d4bfa49870398c97b6ffd3, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!1001 &195230213
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6940,6 +6976,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &224648463
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7810,8 +7855,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 321.79, y: 48.927}
-  m_SizeDelta: {x: 490, y: 150}
+  m_AnchoredPosition: {x: 251.4916, y: 34.539}
+  m_SizeDelta: {x: 387.2031, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &248151760
 MonoBehaviour:
@@ -8567,7 +8612,7 @@ Transform:
   m_GameObject: {fileID: 295993438}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: -0, w: -0.7071068}
-  m_LocalPosition: {x: -528, y: 60.4, z: 2677}
+  m_LocalPosition: {x: -542, y: 60.4, z: 2714}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9151,7 +9196,7 @@ Transform:
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: -0.7071068}
-  m_LocalPosition: {x: -528, y: 60.4, z: 2677}
+  m_LocalPosition: {x: -542, y: 60.4, z: 2714}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9617,6 +9662,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &335790491
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9799,7 +9853,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1547805436056792306, guid: fa1ee6283c0235f469eb5d32767064ca, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -630
+      value: -644
       objectReference: {fileID: 0}
     - target: {fileID: 1547805436056792306, guid: fa1ee6283c0235f469eb5d32767064ca, type: 3}
       propertyPath: m_LocalPosition.y
@@ -9807,7 +9861,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1547805436056792306, guid: fa1ee6283c0235f469eb5d32767064ca, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2672
+      value: 2709
       objectReference: {fileID: 0}
     - target: {fileID: 1547805436056792306, guid: fa1ee6283c0235f469eb5d32767064ca, type: 3}
       propertyPath: m_LocalRotation.w
@@ -10062,6 +10116,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &347668570
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10721,6 +10784,135 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 362469653}
   m_CullTransparentMesh: 1
+--- !u!1 &362943522
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 362943523}
+  - component: {fileID: 362943524}
+  m_Layer: 0
+  m_Name: explosion
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &362943523
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 362943522}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2062954890}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &362943524
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 362943522}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 14067e927ef829445a5ed9ab60236439, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &363236013
 GameObject:
   m_ObjectHideFlags: 0
@@ -10880,6 +11072,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &363262876
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13698,6 +13899,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &461326218
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13938,7 +14148,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 66.15
+  m_fontSize: 65.25
   m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -14887,6 +15097,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &496831876
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15670,6 +15889,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &530293503
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16289,6 +16517,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &535707461
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17474,6 +17711,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &563053215
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18553,6 +18799,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &606945294
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20453,6 +20708,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &738378783
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21026,6 +21290,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &746430859
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23461,8 +23734,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -332.5326, y: 258.45}
-  m_SizeDelta: {x: 512.2801, y: 127.97}
+  m_AnchoredPosition: {x: -246.1795, y: 192.96}
+  m_SizeDelta: {x: 378.621, y: 95.095}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &820681436
 MonoBehaviour:
@@ -23885,6 +24158,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &828354858
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24780,6 +25062,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &844869635
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25303,8 +25594,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 946.92596, y: 258.45}
-  m_SizeDelta: {x: 457.3428, y: 127.97}
+  m_AnchoredPosition: {x: 715.336, y: 192.96}
+  m_SizeDelta: {x: 336.0149, y: 95.092}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &854393866
 MonoBehaviour:
@@ -25462,6 +25753,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &864964633
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26692,6 +26992,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &936600451
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27033,6 +27342,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 0}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &940225752
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28055,9 +28373,9 @@ MonoBehaviour:
   m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -28796,6 +29114,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1005195885
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29386,6 +29713,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1025060426
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30068,6 +30404,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1043613032
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30433,10 +30778,10 @@ RectTransform:
   - {fileID: 1162797763}
   m_Father: {fileID: 980456407}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: 1920, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1056273551
 MonoBehaviour:
@@ -30704,6 +31049,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1081371334
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31391,6 +31745,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1105393162
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31589,6 +31952,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1109134833
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31837,6 +32209,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1114969122
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33074,8 +33455,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -27.5232, y: -220.5161}
-  m_SizeDelta: {x: 1122.3246, y: 171.4849}
+  m_AnchoredPosition: {x: 45.460762, y: -219.48143}
+  m_SizeDelta: {x: 914.6793, y: 169.4156}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1162797764
 MonoBehaviour:
@@ -33811,7 +34192,7 @@ MonoBehaviour:
   escortAnchor: {fileID: 847582300}
   overrideTarget: {fileID: 0}
   cannonShooter: {fileID: 1183917751}
-  enemySearchRadius: 800
+  enemySearchRadius: 400
   targetRefreshInterval: 0.5
   detectionRange: 600
   preferredDistance: 35
@@ -33840,6 +34221,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1183917750
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34064,6 +34454,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1187474503
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34746,6 +35145,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1197616751
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35925,6 +36333,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1250298845
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -36501,6 +36918,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1277043130
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37476,6 +37902,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1312431641
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37833,8 +38268,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1034.245, y: 284.93353}
-  m_SizeDelta: {x: 466.0168, y: 127.9734}
+  m_AnchoredPosition: {x: -774.9633, y: 212.63553}
+  m_SizeDelta: {x: 342.6389, y: 95.0965}
   m_Pivot: {x: 0.31580454, y: 0.7069211}
 --- !u!114 &1322370721
 MonoBehaviour:
@@ -38048,6 +38483,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1327076845
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39240,6 +39684,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1376861100
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39972,6 +40425,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1414701935
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -40356,6 +40818,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1424742312
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -40964,6 +41435,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1433699650
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41232,6 +41712,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1447605203
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42569,6 +43058,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 8300000, guid: 14067e927ef829445a5ed9ab60236439, type: 3}
+  explosionVolume: 1
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1506578631
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43320,6 +43818,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1533705214
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43529,6 +44036,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1536020046
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -45624,6 +46140,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1617427386
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -45867,6 +46392,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1630225136
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46136,6 +46670,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1637090902
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46785,6 +47328,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1660506554
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -47205,6 +47757,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1666452127
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -47727,6 +48288,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1677123787
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -48769,8 +49339,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 963.25, y: 48.927}
-  m_SizeDelta: {x: 490, y: 150}
+  m_AnchoredPosition: {x: 714.9099, y: 34.539}
+  m_SizeDelta: {x: 362.5398, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1729009444
 MonoBehaviour:
@@ -49174,6 +49744,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!1 &1730820896
 GameObject:
   m_ObjectHideFlags: 0
@@ -49781,6 +50360,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1755882188
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50337,6 +50925,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1774173305
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50946,6 +51543,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1789416731
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -52163,6 +52769,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &1848085390
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -53384,8 +53999,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 321.7854, y: 258.45}
-  m_SizeDelta: {x: 504.7862, y: 127.97}
+  m_AnchoredPosition: {x: 244.4873, y: 192.96}
+  m_SizeDelta: {x: 373.1848, y: 95.095}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1871454359
 MonoBehaviour:
@@ -56826,6 +57441,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &2037226531
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57867,6 +58491,7 @@ Transform:
   - {fileID: 1460263605}
   - {fileID: 969948578}
   - {fileID: 930339653}
+  - {fileID: 362943523}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &2065705625 stripped
@@ -57921,6 +58546,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: fa25ea8d1252ea149861a52654f26d9b, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &2068721922
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -59489,6 +60123,15 @@ MonoBehaviour:
   sinkSpeed: 2.5
   sinkTiltAngle: 12
   maxSinkDuration: 8
+  firePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
+  fireSpawnPoint: {fileID: 0}
+  fireLocalOffset: {x: 0, y: 0, z: 0}
+  attachFireToShip: 1
+  fireLifetime: 10
+  explosionSource: {fileID: 362943524}
+  explosionClip: {fileID: 0}
+  explosionVolume: 0.85
+  pitchRange: {x: 0.92, y: 1.08}
 --- !u!114 &2143291084
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -60016,5 +60659,5 @@ SceneRoots:
   - {fileID: 330585546}
   - {fileID: 295993440}
   - {fileID: 455802097}
-  - {fileID: 1944739526}
   - {fileID: 2062954890}
+  - {fileID: 1944739526}
