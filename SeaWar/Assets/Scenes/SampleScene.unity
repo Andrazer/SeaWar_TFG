@@ -1530,10 +1530,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 800
+  detectionRange: 1000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 1000
   aimAngleTolerance: 18
 --- !u!114 &50775647
 MonoBehaviour:
@@ -1573,7 +1573,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 40
+  maxHealth: 50
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -2390,10 +2390,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 800
+  detectionRange: 3000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 3000
   aimAngleTolerance: 18
 --- !u!114 &87891264
 MonoBehaviour:
@@ -2433,7 +2433,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 40
+  maxHealth: 50
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -4808,7 +4808,7 @@ MonoBehaviour:
   detectionRange: 500
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 95
+  fireRange: 500
   aimAngleTolerance: 18
 --- !u!4 &162750446 stripped
 Transform:
@@ -6143,7 +6143,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 100
+  maxHealth: 120
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -6199,7 +6199,7 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 180
+  detectionRange: 500
   preferredDistance: 55
   stopBuffer: 8
   fireRange: 95
@@ -7034,10 +7034,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 2000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 2000
   aimAngleTolerance: 18
 --- !u!114 &224648465
 MonoBehaviour:
@@ -7077,7 +7077,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -8612,7 +8612,7 @@ Transform:
   m_GameObject: {fileID: 295993438}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: -0, w: -0.7071068}
-  m_LocalPosition: {x: -542, y: 60.4, z: 2714}
+  m_LocalPosition: {x: -664, y: 60.4, z: 2722}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9196,7 +9196,7 @@ Transform:
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: -0.7071068}
-  m_LocalPosition: {x: -542, y: 60.4, z: 2714}
+  m_LocalPosition: {x: -664, y: 60.4, z: 2722}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9582,7 +9582,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 60
+  maxHealth: 30
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -9853,7 +9853,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1547805436056792306, guid: fa1ee6283c0235f469eb5d32767064ca, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -644
+      value: -766
       objectReference: {fileID: 0}
     - target: {fileID: 1547805436056792306, guid: fa1ee6283c0235f469eb5d32767064ca, type: 3}
       propertyPath: m_LocalPosition.y
@@ -9861,7 +9861,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1547805436056792306, guid: fa1ee6283c0235f469eb5d32767064ca, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2709
+      value: 2717
       objectReference: {fileID: 0}
     - target: {fileID: 1547805436056792306, guid: fa1ee6283c0235f469eb5d32767064ca, type: 3}
       propertyPath: m_LocalRotation.w
@@ -10174,10 +10174,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 800
+  detectionRange: 3000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 3000
   aimAngleTolerance: 18
 --- !u!114 &347668572
 MonoBehaviour:
@@ -10217,7 +10217,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -11130,10 +11130,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 4000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 4000
   aimAngleTolerance: 18
 --- !u!114 &363262878
 MonoBehaviour:
@@ -11173,7 +11173,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -13957,10 +13957,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 5000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 5000
   aimAngleTolerance: 18
 --- !u!114 &461326220
 MonoBehaviour:
@@ -14000,7 +14000,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -15155,10 +15155,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 1000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 1000
   aimAngleTolerance: 18
 --- !u!114 &496831878
 MonoBehaviour:
@@ -15198,7 +15198,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -17762,7 +17762,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 60
+  maxHealth: 30
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -20766,10 +20766,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 2000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 2000
   aimAngleTolerance: 18
 --- !u!114 &738378785
 MonoBehaviour:
@@ -20809,7 +20809,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -24089,9 +24089,6 @@ PrefabInstance:
       addedObject: {fileID: 828354860}
     - targetCorrespondingSourceObject: {fileID: 6660229644971450580, guid: 5f12e98754b84e940bbab6e57cba4cd0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 828354859}
-    - targetCorrespondingSourceObject: {fileID: 6660229644971450580, guid: 5f12e98754b84e940bbab6e57cba4cd0, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 828354858}
     - targetCorrespondingSourceObject: {fileID: 6660229644971450580, guid: 5f12e98754b84e940bbab6e57cba4cd0, type: 3}
       insertIndex: -1
@@ -24197,30 +24194,6 @@ MonoBehaviour:
   minPitch: 0.95
   maxPitch: 1.05
   requirePlayerInput: 0
---- !u!114 &828354859
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 828354854}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 23db76e964072c144a67c650028943c1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyShipController
-  rb: {fileID: 0}
-  playerTarget: {fileID: 0}
-  cannonShooter: {fileID: 828354858}
-  moveForce: 400
-  maxSpeed: 10
-  turnTorque: 1200
-  maxAngularVelocity: 2
-  detectionRange: 180
-  preferredDistance: 55
-  stopBuffer: 8
-  fireRange: 95
-  aimAngleTolerance: 18
 --- !u!114 &828354860
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24314,7 +24287,7 @@ MonoBehaviour:
   detectionRange: 500
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 95
+  fireRange: 500
   aimAngleTolerance: 18
 --- !u!1 &830467650
 GameObject:
@@ -25215,10 +25188,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 1200
   maxAngularVelocity: 2
-  detectionRange: 500
+  detectionRange: 800
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 95
+  fireRange: 800
   aimAngleTolerance: 18
 --- !u!4 &844869641 stripped
 Transform:
@@ -25328,7 +25301,7 @@ MonoBehaviour:
     m_Bits: 0
   spawnSearchRadius: 2.5
   fireAudioSource: {fileID: 969948579}
-  fireClip: {fileID: 0}
+  fireClip: {fileID: 8300000, guid: 7fb56870d4215cb4a838c3e6d5090906, type: 3}
   minPitch: 0.95
   maxPitch: 1.05
   requirePlayerInput: 1
@@ -25811,10 +25784,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 5000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 5000
   aimAngleTolerance: 18
 --- !u!114 &864964635
 MonoBehaviour:
@@ -25854,7 +25827,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -27050,10 +27023,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 2000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 2000
   aimAngleTolerance: 18
 --- !u!114 &936600453
 MonoBehaviour:
@@ -27093,7 +27066,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -27400,10 +27373,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 4000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 4000
   aimAngleTolerance: 18
 --- !u!114 &940225754
 MonoBehaviour:
@@ -27443,7 +27416,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -28142,7 +28115,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 7fb56870d4215cb4a838c3e6d5090906, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.7
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -29215,7 +29188,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 40
+  maxHealth: 50
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -29771,10 +29744,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 4000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 4000
   aimAngleTolerance: 18
 --- !u!114 &1025060428
 MonoBehaviour:
@@ -29814,7 +29787,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -30462,10 +30435,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 5000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 5000
   aimAngleTolerance: 18
 --- !u!114 &1043613034
 MonoBehaviour:
@@ -30505,7 +30478,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -31107,10 +31080,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 5000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 5000
   aimAngleTolerance: 18
 --- !u!114 &1081371336
 MonoBehaviour:
@@ -31150,7 +31123,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -31803,10 +31776,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 1200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 2000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 2000
   aimAngleTolerance: 18
 --- !u!114 &1105393164
 MonoBehaviour:
@@ -31846,7 +31819,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -32010,10 +31983,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 800
+  detectionRange: 2500
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 2500
   aimAngleTolerance: 18
 --- !u!114 &1109134835
 MonoBehaviour:
@@ -32053,7 +32026,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 40
+  maxHealth: 50
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -32267,10 +32240,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 3000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 3000
   aimAngleTolerance: 18
 --- !u!114 &1114969124
 MonoBehaviour:
@@ -32310,7 +32283,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -34242,7 +34215,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 40
   currentHealth: 100
   maxPropulsion: 100
   currentPropulsion: 0
@@ -35246,7 +35219,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 40
+  maxHealth: 50
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -36391,10 +36364,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 800
+  detectionRange: 3000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 3000
   aimAngleTolerance: 18
 --- !u!114 &1250298847
 MonoBehaviour:
@@ -36434,7 +36407,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 40
+  maxHealth: 50
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -37019,7 +36992,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 40
+  maxHealth: 50
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -37960,10 +37933,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 3000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 3000
   aimAngleTolerance: 18
 --- !u!114 &1312431643
 MonoBehaviour:
@@ -38003,7 +37976,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -38636,10 +38609,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 1200
   maxAngularVelocity: 2
-  detectionRange: 500
+  detectionRange: 1000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 95
+  fireRange: 1000
   aimAngleTolerance: 18
 --- !u!4 &1327076851 stripped
 Transform:
@@ -40483,10 +40456,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 800
+  detectionRange: 3000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 3000
   aimAngleTolerance: 18
 --- !u!114 &1414701937
 MonoBehaviour:
@@ -40526,7 +40499,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -40876,10 +40849,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 5000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 5000
   aimAngleTolerance: 18
 --- !u!114 &1424742314
 MonoBehaviour:
@@ -40919,7 +40892,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -41493,10 +41466,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 3000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 3000
   aimAngleTolerance: 18
 --- !u!114 &1433699652
 MonoBehaviour:
@@ -41536,7 +41509,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -41865,10 +41838,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 1200
   maxAngularVelocity: 2
-  detectionRange: 500
+  detectionRange: 3000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 95
+  fireRange: 3000
   aimAngleTolerance: 18
 --- !u!4 &1447605209 stripped
 Transform:
@@ -42026,9 +41999,9 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 992270185d6596c4192010a59c601f49, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.3
+  m_Volume: 0.4
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -43116,7 +43089,7 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 1200
   maxAngularVelocity: 2
-  detectionRange: 180
+  detectionRange: 300
   preferredDistance: 55
   stopBuffer: 8
   fireRange: 95
@@ -43214,7 +43187,7 @@ MonoBehaviour:
   detectionRange: 500
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 95
+  fireRange: 500
   aimAngleTolerance: 18
 --- !u!1 &1507720824
 GameObject:
@@ -43876,10 +43849,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 4000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 4000
   aimAngleTolerance: 18
 --- !u!114 &1533705216
 MonoBehaviour:
@@ -43919,7 +43892,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -46545,10 +46518,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 1200
   maxAngularVelocity: 2
-  detectionRange: 500
+  detectionRange: 1000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 95
+  fireRange: 1000
   aimAngleTolerance: 18
 --- !u!4 &1630225142 stripped
 Transform:
@@ -46728,10 +46701,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 3000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 3000
   aimAngleTolerance: 18
 --- !u!114 &1637090904
 MonoBehaviour:
@@ -46771,7 +46744,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -47386,10 +47359,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 800
+  detectionRange: 1000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 1000
   aimAngleTolerance: 18
 --- !u!114 &1660506556
 MonoBehaviour:
@@ -47429,7 +47402,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 40
+  maxHealth: 50
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -48346,10 +48319,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 2000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 2000
   aimAngleTolerance: 18
 --- !u!114 &1677123789
 MonoBehaviour:
@@ -48389,7 +48362,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -49605,7 +49578,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 40
   currentHealth: 100
   maxPropulsion: 100
   currentPropulsion: 0
@@ -50418,10 +50391,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 800
+  detectionRange: 5000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 5000
   aimAngleTolerance: 18
 --- !u!114 &1755882190
 MonoBehaviour:
@@ -50461,7 +50434,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -50983,10 +50956,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 800
+  detectionRange: 1000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 1000
   aimAngleTolerance: 18
 --- !u!114 &1774173307
 MonoBehaviour:
@@ -51026,7 +50999,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 40
+  maxHealth: 50
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -51601,10 +51574,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 1000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 1000
   aimAngleTolerance: 18
 --- !u!114 &1789416733
 MonoBehaviour:
@@ -51644,7 +51617,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -52827,10 +52800,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 800
+  detectionRange: 3000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 3000
   aimAngleTolerance: 18
 --- !u!114 &1848085392
 MonoBehaviour:
@@ -52870,7 +52843,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 40
+  maxHealth: 50
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -57499,10 +57472,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 400
+  detectionRange: 3500
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 3500
   aimAngleTolerance: 18
 --- !u!114 &2037226533
 MonoBehaviour:
@@ -57542,7 +57515,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 50
+  maxHealth: 80
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -58604,10 +58577,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 800
+  detectionRange: 1500
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 300
+  fireRange: 1500
   aimAngleTolerance: 18
 --- !u!114 &2068721924
 MonoBehaviour:
@@ -58647,7 +58620,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a102cf8f22c054485e6ff04d00a319, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipStats
-  maxHealth: 40
+  maxHealth: 50
   currentHealth: 0
   maxPropulsion: 100
   currentPropulsion: 0
@@ -60054,9 +60027,6 @@ PrefabInstance:
       addedObject: {fileID: 2143291086}
     - targetCorrespondingSourceObject: {fileID: 6660229644971450580, guid: 5f12e98754b84e940bbab6e57cba4cd0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 2143291085}
-    - targetCorrespondingSourceObject: {fileID: 6660229644971450580, guid: 5f12e98754b84e940bbab6e57cba4cd0, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 2143291084}
     - targetCorrespondingSourceObject: {fileID: 6660229644971450580, guid: 5f12e98754b84e940bbab6e57cba4cd0, type: 3}
       insertIndex: -1
@@ -60162,30 +60132,6 @@ MonoBehaviour:
   minPitch: 0.95
   maxPitch: 1.05
   requirePlayerInput: 0
---- !u!114 &2143291085
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2143291080}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 23db76e964072c144a67c650028943c1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyShipController
-  rb: {fileID: 0}
-  playerTarget: {fileID: 0}
-  cannonShooter: {fileID: 2143291084}
-  moveForce: 400
-  maxSpeed: 10
-  turnTorque: 1200
-  maxAngularVelocity: 2
-  detectionRange: 180
-  preferredDistance: 55
-  stopBuffer: 8
-  fireRange: 95
-  aimAngleTolerance: 18
 --- !u!114 &2143291086
 MonoBehaviour:
   m_ObjectHideFlags: 0
