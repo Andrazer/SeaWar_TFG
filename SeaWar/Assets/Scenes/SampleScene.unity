@@ -757,7 +757,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1547805436056792306, guid: fa1ee6283c0235f469eb5d32767064ca, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1405
+      value: 1319
       objectReference: {fileID: 0}
     - target: {fileID: 1547805436056792306, guid: fa1ee6283c0235f469eb5d32767064ca, type: 3}
       propertyPath: m_LocalPosition.y
@@ -765,7 +765,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1547805436056792306, guid: fa1ee6283c0235f469eb5d32767064ca, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 806
+      value: 720
       objectReference: {fileID: 0}
     - target: {fileID: 1547805436056792306, guid: fa1ee6283c0235f469eb5d32767064ca, type: 3}
       propertyPath: m_LocalRotation.w
@@ -11130,10 +11130,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 4000
+  detectionRange: 2000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 4000
+  fireRange: 2000
   aimAngleTolerance: 18
 --- !u!114 &363262878
 MonoBehaviour:
@@ -13957,10 +13957,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 5000
+  detectionRange: 1000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 5000
+  fireRange: 1000
   aimAngleTolerance: 18
 --- !u!114 &461326220
 MonoBehaviour:
@@ -27373,10 +27373,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 4000
+  detectionRange: 2000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 4000
+  fireRange: 2000
   aimAngleTolerance: 18
 --- !u!114 &940225754
 MonoBehaviour:
@@ -31080,10 +31080,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 5000
+  detectionRange: 2000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 5000
+  fireRange: 2000
   aimAngleTolerance: 18
 --- !u!114 &1081371336
 MonoBehaviour:
@@ -32240,10 +32240,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 3000
+  detectionRange: 2000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 3000
+  fireRange: 2000
   aimAngleTolerance: 18
 --- !u!114 &1114969124
 MonoBehaviour:
@@ -37933,10 +37933,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 3000
+  detectionRange: 2000
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 3000
+  fireRange: 2000
   aimAngleTolerance: 18
 --- !u!114 &1312431643
 MonoBehaviour:
@@ -40088,7 +40088,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6279763078334446190, guid: 5f12e98754b84e940bbab6e57cba4cd0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 987
+      value: 1293
       objectReference: {fileID: 0}
     - target: {fileID: 6279763078334446190, guid: 5f12e98754b84e940bbab6e57cba4cd0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -41838,10 +41838,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 1200
   maxAngularVelocity: 2
-  detectionRange: 3000
+  detectionRange: 500
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 3000
+  fireRange: 500
   aimAngleTolerance: 18
 --- !u!4 &1447605209 stripped
 Transform:
@@ -43184,10 +43184,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 1200
   maxAngularVelocity: 2
-  detectionRange: 500
+  detectionRange: 300
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 500
+  fireRange: 300
   aimAngleTolerance: 18
 --- !u!1 &1507720824
 GameObject:
@@ -46518,10 +46518,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 1200
   maxAngularVelocity: 2
-  detectionRange: 1000
+  detectionRange: 500
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 1000
+  fireRange: 500
   aimAngleTolerance: 18
 --- !u!4 &1630225142 stripped
 Transform:
@@ -52800,10 +52800,10 @@ MonoBehaviour:
   maxSpeed: 10
   turnTorque: 200
   maxAngularVelocity: 2
-  detectionRange: 3000
+  detectionRange: 500
   preferredDistance: 55
   stopBuffer: 8
-  fireRange: 3000
+  fireRange: 500
   aimAngleTolerance: 18
 --- !u!114 &1848085392
 MonoBehaviour:
